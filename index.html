@@ -193,6 +193,21 @@
       font-size: 0.9rem;
     }
 
+    .play-link {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--bg-primary);
+      padding: 12px 24px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .play-link:focus {
+      outline: 2px solid var(--text-primary);
+      outline-offset: 2px;
+    }
+
     .platform-icon {
       width: 20px;
       height: 20px;
@@ -283,6 +298,17 @@
       <section>
         <h2>Our Games</h2>
         <div class="games-grid">
+          <article class="game-card">
+            <div class="game-header">
+              <h3 class="game-title">Open Mahjong</h3>
+              <span class="badge">Play Now</span>
+            </div>
+            <p class="game-tagline">Relaxing tile-matching solitaire</p>
+            <p class="game-description">
+              Match free pairs of tiles to clear shaped boards across 13 levels. Choose traditional tiles or a playful modern set. Every deal can be solved, and you can shuffle when you get stuck.
+            </p>
+            <a href="mahjong/" class="play-link">Play in your browser</a>
+          </article>
           <article class="game-card">
             <div class="game-header">
               <h3 class="game-title">WordDillo</h3>
